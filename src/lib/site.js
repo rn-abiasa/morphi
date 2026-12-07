@@ -10,6 +10,7 @@ export const COPYRIGHT_OWNER = "Morpli";
 // Empty string hides the related button/dialog
 export const SUPPORT_URL = "https://saweria.co/morpli";
 export const TIKTOK_URL = "https://tiktok.com/@_abiasa";
+export const IG_URL = "https://instagram.com/rnabiasa";
 
 // Promo banner below the controls; an empty `url` hides it.
 // `images`: imports from src/assets, crossfaded every `interval` ms when there are several.

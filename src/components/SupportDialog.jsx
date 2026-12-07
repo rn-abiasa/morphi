@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { TIKTOK_URL } from "../lib/site";
+import { TIKTOK_URL, IG_URL } from "../lib/site";
 
 // Post-download dialog on the native <dialog> (focus trap and Esc come for free;
 // backdrop clicks are handled below).
@@ -32,17 +32,17 @@ export default function SupportDialog({ open, onClose }) {
           id="support-title"
           className="text-[20px] font-semibold tracking-[-0.02em] text-ink"
         >
-          Support me on TikTok
+          Support me on Instagram
         </h2>
 
         <a
-          href={TIKTOK_URL}
+          href={IG_URL}
           target="_blank"
           rel="noreferrer"
           onClick={onClose}
           className="mt-5 flex h-12 items-center justify-center rounded-full bg-ink text-[15px] font-semibold text-paper shadow-[inset_0_1px_0_rgba(255,255,255,0.25),0_8px_24px_-8px_rgba(0,0,0,0.5)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.15),0_8px_24px_-8px_rgba(0,0,0,0.7)] transition hover:bg-black dark:hover:bg-white active:scale-[0.98]"
         >
-          Open TikTok
+          Open Instagram
         </a>
 
         <button
