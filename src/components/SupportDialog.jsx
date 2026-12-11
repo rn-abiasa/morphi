@@ -32,7 +32,7 @@ export default function SupportDialog({ open, onClose }) {
           id="support-title"
           className="text-[20px] font-semibold tracking-[-0.02em] text-ink"
         >
-          Support me on Instagram
+          Support me on Instagram for keep update Morpli PFP
         </h2>
 
         <a
